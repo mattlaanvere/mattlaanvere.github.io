@@ -16,7 +16,8 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # Playwright, which the export renders pages with, does not support Ubuntu 26.04 yet.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
@@ -43,6 +44,10 @@ jobs:
       - name: Export site
         working-directory: site
         run: kobweb export --layout static --notty
+
+      # kobweb export exits 0 even when the export fails; never publish an empty site.
+      - name: Check the export produced the site
+        run: test -f site/.kobweb/site/index.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
