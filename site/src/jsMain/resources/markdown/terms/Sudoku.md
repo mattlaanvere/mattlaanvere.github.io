@@ -5,7 +5,7 @@ title: Terms of Service — Sudoku
 
 # Sudoku Terms of Service
 
-**Last Updated:** December 6, 2026
+**Last Updated:** December 12, 2026
 
 These terms cover your use of the Sudoku app ("the app"), built and maintained by
 an independent developer ("I", "me"). By downloading or using the
@@ -21,7 +21,7 @@ except where the law allows it regardless of these terms.
 ## What the app costs
 
 The app is currently free, with no ads and nothing to buy. If paid features are
-ever added, they will be offered through Google Play and these terms will be
+ever added, they will be offered through the App Store or Google Play and these terms will be
 updated before they appear.
 
 ## Your data and progress
@@ -33,7 +33,7 @@ collects, and how, is described in the
 
 ## Services from other companies
 
-Some features rely on services run by others, such as Google Play Games for
+Some features rely on services run by others, such as Game Center and Google Play Games for
 achievements and your phone's own sharing and notification features. Those
 services are governed by their own terms, and I'm not responsible for them.
 
@@ -59,7 +59,7 @@ the app, or end your licence if you break these terms.
 
 I may update these terms from time to time. The "Last Updated" date at the top of
 this page will reflect the most recent revision. Material changes will be announced
-through the app's release notes on the Google Play Store.
+through the app's release notes on the App Store and Google Play.
 
 ## Governing law
 

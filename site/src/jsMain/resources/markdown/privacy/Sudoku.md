@@ -5,97 +5,68 @@ title: Privacy Policy — Sudoku
 
 # Sudoku Privacy Policy
 
-**Last Updated:** December 6, 2026
+**Last Updated: December 12, 2026**
 
-This Sudoku app is built and maintained by an independent developer. It contains
-no ads, no third-party SDKs beyond Google's (Firebase and Google Play services), and
-does not require an account. This policy describes the limited data the app collects
-and how it is used.
+This policy covers the Sudoku app on iPhone, iPad and Android. The app is built and maintained by an independent developer. It has no ads, needs no account, and uses no outside software to collect data other than Google's. This page says what the app collects, why, how long it is kept, and what you can do about it.
 
 ## What the app collects
 
-The app uses **Google Firebase** to understand how the app is used and to keep it
-stable. Three Firebase products are enabled:
+The app uses three Google Firebase services. None of them is given your name, your email address or anything you type.
 
-1. **Firebase Analytics — anonymized usage events.**
-   The app records events such as which screen you are viewing, when a game starts
-   or finishes, the difficulty of that game, which settings you toggle, whether you
-   share a result, and whether you use the Daily puzzle, its reminder and its
-   home-screen widget. Events never include the contents of your puzzle, your inputs,
-   or any free-text data. Firebase Analytics may use Google's advertising identifier
-   on your device for internal analytics attribution; this app does not show ads,
-   does not perform any ad targeting, and does not share data with advertising
-   networks.
+**How the app is used (Firebase Analytics).** The app records events such as which screen you open, when a game starts, pauses or finishes, its difficulty and how long it took, your streak's length, which settings and theme you choose, and whether you share a result or use the Daily, its reminder or its widget. An event about a game can carry a code for the puzzle's starting grid, which says which puzzle it was. The digits and notes you enter are never sent. I use this to see which parts of the app are used and what to improve.
 
-2. **Firebase Crashlytics — anonymized crash diagnostics.**
-   If the app crashes, a diagnostic report is sent to Crashlytics so the bug can
-   be fixed. Reports include stack traces and device/OS information provided by
-   Crashlytics by default. To help reproduce puzzle-specific bugs, crash reports
-   may also include a non-personal identifier derived from the puzzle you were
-   playing — this identifier is tied to the puzzle and not to you or your device.
+Firebase also records your device model, system version, app version and approximate location, such as your city, which Google works out from your internet address. The app never asks for your phone's location.
 
-3. **Firebase Performance Monitoring — anonymized timing data.**
-   The app records how long key operations take (for example, generating a new
-   puzzle or saving game state). Only operation names and durations are recorded.
+To count players without knowing who they are, Firebase gives each copy of the app a random identifier. On iPhone and iPad it also reads Apple's vendor identifier, which is shared only between apps from the same developer. On Android, version 1.2.1 and earlier may also use Google's advertising identifier; later versions do not. The app shows no ads, and does not follow you across other companies' apps or websites.
 
-**How the app was installed.** On its first launch after a new install, the app
-reads the referral details Google Play provides for that install. If the install
-came from a link someone shared from the app, it records a single anonymized event
-saying so. Nothing else from the referral is kept or sent.
+**Crashes (Firebase Crashlytics).** If the app crashes or meets an error, it sends a report of what the app was doing, with device and system details, an installation identifier, and the code of the puzzle you were playing, if any. I use this to fix bugs.
 
-Analytics and performance data are disabled entirely in development builds and
-are only sent from the released app on the Google Play Store.
+**Speed (Firebase Performance Monitoring).** The app records how long things take, such as starting up or making a new puzzle, with device and system details and your country, which Google works out from your internet address. I use this to keep the app fast.
+
+**Installs from a shared link (Android only).** On its first launch, the Android app reads the referral details Google Play gives it. If you installed from a link shared from the app, it records that once. Nothing else from the referral is kept or sent.
+
+## How long it is kept
+
+- Usage events: up to 14 months after you last use the app, then deleted by Google.
+- Crash reports: 90 days, then Google begins removing them.
+- Speed data: 30 days where it is tied to an internet address and 60 days where it is tied to an installation, then Google begins removing it.
+
+Totals that describe no single person or device, such as how many games were played in a month, may be kept longer.
+
+## Your choices
+
+Uninstalling the app stops all collection.
+
+To ask for data to be deleted, or to ask anything about it, email mattlaanvere.dev@gmail.com. Because the app never learns who you are, I may not be able to tell which records came from you. Anything I can't pick out is deleted on the schedule above.
 
 ## What stays on your device
 
-Your game progress, puzzle history, Daily streak and calendar, theme, reminder
-time, and gameplay preferences (highlighting, hints, etc.) are stored locally on
-your device and never uploaded. Uninstalling the app deletes all of this data.
+Your games, puzzle history, streak, calendar, theme, reminder time and other settings are stored on your device. They are not sent to me. Uninstalling the app deletes them from the device. If your phone backs itself up to iCloud or Google, that backup may include them, and is controlled in your phone's settings.
 
 ## Daily reminder
 
-If you turn on the daily reminder, it is scheduled on your device by your phone's
-own notification system. No server sends it, and nothing about it leaves your
-device. You can turn it off at any time in the app's settings or your phone's.
+If you turn on the daily reminder, your phone schedules it. No server sends it. You can turn it off at any time in the app's settings or your phone's.
 
 ## Sharing
 
-When you choose to share a result, the app hands your phone's share sheet a short
-text (and, for a Daily, a picture of the techniques it needed) with a link to the
-app on Google Play. It contains nothing about you, and it goes only where you send
-it.
+When you share a result, the app hands your phone's share sheet a short text with a link to the app's store page and, for a Daily, a picture. It contains nothing about you, and goes only where you send it.
 
-## Google Play Games
+## Game Center and Google Play Games
 
-Signing in to Google Play Games is optional and is used only for achievements.
-Sign-in is handled by Google Play Games on your device; the app does not see or
-store your Google account details. Achievements you earn are kept by Google under
-your Play Games profile, under [Google's Privacy Policy](https://policies.google.com/privacy).
+Achievements use Game Center on iPhone and iPad, and Google Play Games on Android. If you are signed in to them, the app sends the achievements you earn, and Apple or Google keeps them under your profile and its own privacy policy. You don't need either to play, and the app does not send your profile to me.
 
-## Third parties
+## Who else receives data
 
-The app shares data only with Google LLC, through Firebase, Google Play Games (if
-you sign in) and Google Play's install referral service, under
-[Google's Privacy Policy](https://policies.google.com/privacy). No data is sold
-or shared with any other third party.
-
-## Accounts
-
-The app does not require an account or any form of registration. The only sign-in
-it offers is the optional Google Play Games sign-in described above.
+Google receives the data described above through Firebase, and handles it for me under [Firebase's data protection terms](https://firebase.google.com/support/privacy) and [Google's Privacy Policy](https://policies.google.com/privacy), which require it to be protected. Google may store it in any country where it has facilities. Apple or Google receives your achievements if you are signed in to their games service. Data is not sold, and nobody else is given it.
 
 ## Children
 
-The app does not knowingly collect personal information from anyone, including
-children under 13. If you believe a child has provided personal information,
-please contact me and I will remove it.
+The app does not knowingly collect a child's name, contact details or other information that says who they are. If you believe a child has sent me such information, email me and I will delete it.
 
 ## Changes to this policy
 
-I may update this policy from time to time. The "Last Updated" date at the top
-of this page will reflect the most recent revision. Material changes will be
-announced through the app's release notes on the Google Play Store.
+The date at the top shows the latest version. Important changes are also mentioned in the app's release notes.
 
 ## Contact
 
-Privacy questions can be sent to **mattlaanvere.dev@gmail.com**.
+mattlaanvere.dev@gmail.com
