@@ -39,10 +39,6 @@ Uninstalling the app stops all collection.
 
 To ask for data to be deleted, or to ask anything about it, email mattlaanvere.dev@gmail.com. Because the app never learns who you are, I may not be able to tell which records came from you. Anything I can't pick out is deleted on the schedule above.
 
-## If you live in Europe or the UK
-
-You have the right to ask what data the app holds about you, to have it corrected or deleted, to object to its use or ask for it to be limited, and to receive a copy. Email me to use any of these, and I'll do what I can within the limit described above. You can also complain to your country's data protection authority; in the UK, that is the Information Commissioner's Office.
-
 ## What stays on your device
 
 Your games, puzzle history, streak, calendar, theme, reminder time and other settings are stored on your device. Apart from the usage events described above, nothing about them is sent to me. Uninstalling the app deletes them from the device. If your phone backs itself up to iCloud or Google, that backup may include them, and is controlled in your phone's settings.
